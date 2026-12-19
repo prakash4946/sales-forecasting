@@ -1,0 +1,136 @@
+{
+  "data": "synthetic daily sales (src/data.py, seed=42)",
+  "n_days": 910,
+  "date_range": [
+    "2024-01-01",
+    "2026-06-28"
+  ],
+  "mean_daily_sales": 1402.0,
+  "backtest": {
+    "horizon_days": 28,
+    "n_origins": 6,
+    "origin_step_days": 28,
+    "per_origin": [
+      {
+        "origin_date": "2026-01-12",
+        "train_days": 742,
+        "holt_winters": {
+          "mape_pct": 11.02,
+          "rmse": 218.25
+        },
+        "lag_ridge": {
+          "mape_pct": 5.964,
+          "rmse": 129.14
+        },
+        "seasonal_naive": {
+          "mape_pct": 12.73,
+          "rmse": 308.79
+        }
+      },
+      {
+        "origin_date": "2026-02-09",
+        "train_days": 770,
+        "holt_winters": {
+          "mape_pct": 13.638,
+          "rmse": 274.35
+        },
+        "lag_ridge": {
+          "mape_pct": 9.263,
+          "rmse": 219.86
+        },
+        "seasonal_naive": {
+          "mape_pct": 14.402,
+          "rmse": 360.71
+        }
+      },
+      {
+        "origin_date": "2026-03-09",
+        "train_days": 798,
+        "holt_winters": {
+          "mape_pct": 11.912,
+          "rmse": 277.42
+        },
+        "lag_ridge": {
+          "mape_pct": 7.544,
+          "rmse": 205.62
+        },
+        "seasonal_naive": {
+          "mape_pct": 14.862,
+          "rmse": 364.71
+        }
+      },
+      {
+        "origin_date": "2026-04-06",
+        "train_days": 826,
+        "holt_winters": {
+          "mape_pct": 13.263,
+          "rmse": 307.5
+        },
+        "lag_ridge": {
+          "mape_pct": 6.574,
+          "rmse": 178.11
+        },
+        "seasonal_naive": {
+          "mape_pct": 19.67,
+          "rmse": 465.13
+        }
+      },
+      {
+        "origin_date": "2026-05-04",
+        "train_days": 854,
+        "holt_winters": {
+          "mape_pct": 8.232,
+          "rmse": 247.23
+        },
+        "lag_ridge": {
+          "mape_pct": 7.945,
+          "rmse": 234.66
+        },
+        "seasonal_naive": {
+          "mape_pct": 10.148,
+          "rmse": 301.35
+        }
+      },
+      {
+        "origin_date": "2026-06-01",
+        "train_days": 882,
+        "holt_winters": {
+          "mape_pct": 8.362,
+          "rmse": 227.79
+        },
+        "lag_ridge": {
+          "mape_pct": 6.631,
+          "rmse": 187.36
+        },
+        "seasonal_naive": {
+          "mape_pct": 7.057,
+          "rmse": 220.55
+        }
+      }
+    ],
+    "pooled": {
+      "holt_winters": {
+        "mape_pct": 11.071,
+        "rmse": 260.59
+      },
+      "lag_ridge": {
+        "mape_pct": 7.32,
+        "rmse": 195.44
+      },
+      "seasonal_naive": {
+        "mape_pct": 13.145,
+        "rmse": 345.03
+      }
+    }
+  },
+  "holt_winters_params": {
+    "alpha": 0.05,
+    "beta": 0.05,
+    "gamma": 0.05,
+    "period": 7
+  },
+  "next_28_days_mean_forecast": {
+    "holt_winters": 1946.06,
+    "lag_ridge": 1845.4
+  }
+}
